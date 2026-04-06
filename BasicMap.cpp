@@ -2,6 +2,7 @@
 using namespace std;
 int main()
 {
+    //learning github and commenting this line from github.
     map<string, int> m;
     m["Laptop"]=20;
     m["Keyboard"]=100;
