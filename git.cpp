@@ -7,7 +7,8 @@ int main()
     github["Moshiur"]=1;
     github["Naeem"]=2;
     github["Sohan"]=3;
-
+    github["Moshiur"]++;
+    cout<<"Students and their collections of watches: "<<endl;
     for(auto &it: github)
         {
             cout<<it.first<<" : "<<it.second<<endl;
