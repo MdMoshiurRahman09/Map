@@ -3,6 +3,8 @@ using namespace std;
 int main()
 {
     //learning github and commenting this line from github.
+    //learning how to push in github and commenting this from local server
+    cout<<"I'm learning github and map"<<endl;
     map<string, int> m;
     m["Laptop"]=20;
     m["Keyboard"]=100;
